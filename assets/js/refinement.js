@@ -61,7 +61,7 @@
     const toast = document.getElementById("copy-toast");
     clearTimeout(toastTimer);
     try {
-      await navigator.clipboard.writeText("artem.yaroshenko0513@gmail.com");
+      await navigator.clipboard.writeText("Alexandru_Filipescu@hotmail.com");
       toast.textContent = "Email copied successfully";
     } catch {
       toast.textContent =
