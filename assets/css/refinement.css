@@ -1783,7 +1783,7 @@ body.refined-page #contact {
     width: auto !important;
     max-width: none !important;
     height: auto !important;
-    max-height: 600px !important;
+    max-height: 880px !important;
     object-fit: contain;
   }
 }
