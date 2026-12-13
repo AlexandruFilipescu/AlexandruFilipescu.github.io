@@ -1772,3 +1772,17 @@ body.refined-page #contact {
     transform: none;
   }
 }
+
+/* Hero portrait: plain photo, no fade or colour treatment */
+@media (min-width: 992px) {
+  body.refined-page .bg-benner-img-four.hero-portrait {
+    width: auto !important;
+  }
+  body.refined-page .bg-benner-img-four.hero-portrait img {
+    width: auto !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: 520px !important;
+    object-fit: contain;
+  }
+}
